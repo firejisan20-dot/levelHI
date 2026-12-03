@@ -1,0 +1,63 @@
+{
+  "3107777974": {
+    "initial_total_glory": 35444,
+    "initial_weekly_glory": 29142,
+    "started_at": 1796278895.977141,
+    "history": [
+      {
+        "t": 1796278895,
+        "time": "12:21",
+        "total_glory": 35444,
+        "weekly_glory": 29142,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796278945,
+        "time": "12:22",
+        "total_glory": 35444,
+        "weekly_glory": 29142,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796278994,
+        "time": "12:23",
+        "total_glory": 35444,
+        "weekly_glory": 29142,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796279041,
+        "time": "12:24",
+        "total_glory": 35444,
+        "weekly_glory": 29142,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1796279091,
+        "time": "12:24",
+        "total_glory": 35444,
+        "weekly_glory": 29142,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "3107777974",
+      "clan_name": "GLORY_X",
+      "captain_uid": 19239088695,
+      "level": 2,
+      "capacity": 25,
+      "member_count": 25,
+      "slogan": "Welcome!",
+      "region": "BD",
+      "honor_points": 202649,
+      "total_glory": 35444,
+      "weekly_glory": 29142,
+      "next_reward_at": 1796594400
+    }
+  }
+}
